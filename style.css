@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #fff; /* Fondo blanco */
+    color: #000; /* Texto negro */
+}
+
+h1 {
+    margin-top: 20px;
+    font-size: 28px;
+}
+
+.menu {
+    list-style: none;
+    padding: 0;
+    margin: 50px auto;
+    display: inline-block;
+}
+
+.menu li {
+    margin: 30px 0; /* Mucho más espacio entre cada enlace */
+}
+
+.menu a {
+    text-decoration: none;
+    color: #000; /* Negro puro */
+    font-size: 20px;
+}
+
+.menu a:hover {
+    text-decoration: underline; /* Solo subrayado al pasar el mouse */
+}

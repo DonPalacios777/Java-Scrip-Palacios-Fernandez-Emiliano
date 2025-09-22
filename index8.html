@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Problema 8 - Utilidad por Antigüedad</title>
+  <link rel="stylesheet" href="style8.css">
+</head>
+<body>
+  <h2>Problema 8: Utilidad por Antigüedad</h2>
+  
+  <label for="salario">Salario mensual:</label>
+  <input type="number" id="salario" placeholder="Ingresa tu salario"><br><br>
+
+  <label for="antiguedad">Antigüedad (años):</label>
+  <input type="number" id="antiguedad" placeholder="Ingresa tus años"><br><br>
+
+  <button onclick="calcularUtilidad()">Calcular Utilidad</button>
+
+  <p id="resultado"></p>
+
+  <script>
+    function calcularUtilidad() {
+      const salario = parseFloat(document.getElementById("salario").value);
+      const antiguedad = parseFloat(document.getElementById("antiguedad").value);
+      let porcentaje = 0;
+
+      if (antiguedad < 1) {
+        porcentaje = 0.05;
+      } else if (antiguedad < 2) {
+        porcentaje = 0.07;
+      } else if (antiguedad < 5) {
+        porcentaje = 0.10;
+      } else if (antiguedad < 10) {
+        porcentaje = 0.15;
+      } else {
+        porcentaje = 0.20;
+      }
+
+      const utilidad = salario * porcentaje;
+      document.getElementById("resultado").innerText = 
+        `La utilidad correspondiente es: $${utilidad.toFixed(2)}`;
+    }
+  </script>
+</body>
+</html>

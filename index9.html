@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Problema 9 - Validador de Formulario</title>
+  <link rel="stylesheet" href="style9.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Registro</h1>
+    <form id="formRegistro">
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <label for="email">Correo electrónico:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="comentarios">Comentarios:</label>
+      <textarea id="comentarios" name="comentarios" maxlength="50" required></textarea>
+
+      <label for="password">Contraseña:</label>
+      <input type="password" id="password" name="password" required>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+
+  <script src="p9.js"></script>
+</body>
+</html>

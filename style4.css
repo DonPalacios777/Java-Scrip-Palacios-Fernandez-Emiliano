@@ -1,0 +1,30 @@
+body {
+  font-family: sans-serif;
+  margin: 20px;
+  background: #fff;
+  color: #000;
+}
+
+h1 {
+  font-size: 20px;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+input, button {
+  margin-top: 5px;
+  padding: 5px;
+  font-size: 14px;
+}
+
+button {
+  cursor: pointer;
+}
+
+#resultado {
+  margin-top: 15px;
+  font-weight: bold;
+}
